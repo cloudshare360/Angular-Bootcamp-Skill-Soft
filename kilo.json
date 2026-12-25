@@ -1,0 +1,41 @@
+{
+  "name": "angular-bootcamps-skill-soft",
+  "description": "Angular bootcamp resources organized by learning order and version",
+  "version": "1.0.0",
+  "agentic": {
+    "enabled": true,
+    "tokenOptimization": true,
+    "contextStrategy": "workspace-aware",
+    "maxContextFiles": 10,
+    "preferExistingFiles": true
+  },
+  "techStack": {
+    "primary": ["Angular", "TypeScript"],
+    "angularVersions": [17, 18, 19, 21],
+    "packageManager": "npm",
+    "cli": "Angular CLI"
+  },
+  "conventions": {
+    "standaloneComponents": true,
+    "signals": true,
+    "nativeControlFlow": true,
+    "injectOverConstructor": true,
+    "onPush": true
+  },
+  "agent": {
+    "defaultModel": "kilo-auto/free",
+    "reasoningEffort": "low",
+    "summaryEveryN": 5
+  },
+  "paths": {
+    "commands": ".kilo/command",
+    "agents": ".kilo/agent",
+    "skills": ".kilo/skill"
+  },
+  "rules": {
+    "noCommitUnlessAsked": true,
+    "readBeforeEdit": true,
+    "verifyAngularVersion": true,
+    "minimizeComments": true
+  }
+}
