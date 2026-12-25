@@ -2,6 +2,11 @@
 
 This repository collects resources for multiple Angular bootcamps.
 
+## Table of Contents
+
+- [Bootcamps](#bootcamps)
+- [Notes](#notes)
+
 ## Bootcamps
 
 | Bootcamp | Folder | Angular Version |
