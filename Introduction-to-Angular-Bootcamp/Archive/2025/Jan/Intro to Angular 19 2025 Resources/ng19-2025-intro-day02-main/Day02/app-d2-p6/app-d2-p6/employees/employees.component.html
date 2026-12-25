@@ -1,0 +1,8 @@
+<p>employees works!</p>
+@for(employee of employees$ | async; track $index){
+  <div>
+    <span>Employee Name: <span class="fw-bold">{{employee.username}}</span></span>
+    <span>&nbsp;</span>
+    <span>Password: <span class="fw-bold">{{employee.password}}</span></span>
+  </div>
+}
