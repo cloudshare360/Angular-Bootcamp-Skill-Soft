@@ -1,2 +1,18 @@
-# Introduction-to-Angular-Bootcamp
-Introduction to Angular Bootcamp: https://github.com/Skillsoft-Content/Introduction-to-Angular-Bootcamp/blob/main/Introduction%20to%20Angular%20Bootcamp%20Resources%20Feb%202026.zip
+# Angular Bootcamps - Skillsoft
+
+This repository collects resources for multiple Angular bootcamps.
+
+## Bootcamps
+
+| Bootcamp | Folder | Angular Version |
+| --- | --- | --- |
+| Introduction to Angular (Jan 2025) | `Introduction-to-Angular-Bootcamp/Archive/2025/Jan/` | Angular 17 (starter: 19) |
+| Introduction to Angular (Feb 2026) | `Introduction-to-Angular-Bootcamp/Introduction to Angular Bootcamp Resources Feb 2026/` | Angular 17 (starter: 19) |
+| Introduction to Angular with AI (Sep 2026) | `Introduction to Angular with AI Bootcamp Resources Sep 2026/` | Angular 17 (code-d1), Angular 21 (code-d2/d3) |
+| GitHub Copilot with Angular (2025) | `GitHub-Copilot-with-Angular-Bootcamp/` | Angular 18 |
+
+## Notes
+
+- Versions are derived from `@angular/core` dependency in each bootcamp's `package.json`.
+- Some bootcamp code is distributed as `.zip` archives; versions were checked inside those archives.
+- `skills19_starter` projects use Angular 19.
