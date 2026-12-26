@@ -1,0 +1,14 @@
+.form-group {
+  margin-bottom: 12px;
+}
+
+label {
+  display: inline-block;
+  width: 150px;
+  text-align: right;
+}
+
+button {
+  margin-left: 155px;
+  margin-top: 10px;
+}

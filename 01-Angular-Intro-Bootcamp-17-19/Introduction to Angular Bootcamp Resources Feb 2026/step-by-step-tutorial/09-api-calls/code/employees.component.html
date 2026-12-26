@@ -1,0 +1,8 @@
+<h2>Employees</h2>
+@for (employee of employees$ | async; track $index) {
+  <div>
+    Employee {{ employee.username }} using {{ employee.password }}
+  </div>
+} @empty {
+  <p>No employees found.</p>
+}
