@@ -16,3 +16,9 @@
 
 - Folders prefixed with an index indicate recommended learning sequence.
 - Angular versions reflect `@angular/core` dependency in each project's package.json.
+
+## Step-by-Step Tutorial (Feb 2026)
+`01-Angular-Intro-Bootcamp-17-19/Introduction to Angular Bootcamp Resources Feb 2026/step-by-step-tutorial/`
+- `01-setup` ... `14-service/` — topic folders, each with README + runnable `code/` app
+- `hands-on/` — canonical runnable app with tests (unit 100% coverage, Playwright functional)
+- `TUTORIAL-Day01.md`, `TUTORIAL-Day02.md` — full tutorials
