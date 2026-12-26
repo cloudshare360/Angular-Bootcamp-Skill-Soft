@@ -1,0 +1,6 @@
+{
+  "employees": [
+    { "username": "Axle", "password": "1234" },
+    { "username": "Tom", "password": "pass" }
+  ]
+}
