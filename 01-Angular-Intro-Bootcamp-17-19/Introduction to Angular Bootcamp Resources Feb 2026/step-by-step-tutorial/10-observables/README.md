@@ -13,3 +13,11 @@ Visit http://localhost:4200/employees.
 
 ## What is achieved
 Employee list rendered reactively from the HTTP observable.
+
+## Concepts & Theory
+Observables represent async streams. The `async` pipe subscribes/unsubscribes automatically. `@for ... track $index` renders lists with native control flow.
+
+## Hands-on
+- `hands-on/src/app/employees/employees.component.html`
+- `hands-on/src/app/employees/employees.component.ts`
+

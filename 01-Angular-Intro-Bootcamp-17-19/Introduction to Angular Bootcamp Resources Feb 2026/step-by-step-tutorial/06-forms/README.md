@@ -15,3 +15,11 @@ Visit http://localhost:4200/register.
 
 ## What is achieved
 A working reactive register form wired to the component's form group.
+
+## Concepts & Theory
+Reactive forms use `FormGroup`/`FormControl` with `ReactiveFormsModule`. Binding: `[formGroup]`, `(ngSubmit)`, `formControlName`. Value access via `this.registerForm.value`.
+
+## Hands-on
+- `hands-on/src/app/register/register.component.ts`
+- `hands-on/src/app/register/register.component.html`
+

@@ -15,3 +15,11 @@ Visit http://localhost:4200/login with Axle / 1234.
 
 ## What is achieved
 Successful login persists the user and redirects to home; invalid stays on login.
+
+## Concepts & Theory
+Query params filter JSON Server (`?username=...`). Compare returned user. Persist via `localStorage.setItem`. Redirect with `Router.navigateByUrl`.
+
+## Hands-on
+- `hands-on/src/app/login/login.component.ts`
+- `hands-on/src/app/auth/auth.service.ts`
+

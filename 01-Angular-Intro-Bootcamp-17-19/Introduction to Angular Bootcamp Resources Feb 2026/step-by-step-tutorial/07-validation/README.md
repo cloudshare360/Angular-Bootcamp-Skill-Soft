@@ -13,3 +13,11 @@ Visit http://localhost:4200/register.
 
 ## What is achieved
 Client-side form validation with inline error messages using Angular 19 native control flow.
+
+## Concepts & Theory
+`Validators.required` enforces rules. Form status: `valid`, `pristine`/`dirty`, `touched`/`untouched`. Angular 19 native `@if` replaces `*ngIf`.
+
+## Hands-on
+- `hands-on/src/app/register/register.component.html` (`@if` blocks)
+- `hands-on/src/app/register/register.component.ts`
+

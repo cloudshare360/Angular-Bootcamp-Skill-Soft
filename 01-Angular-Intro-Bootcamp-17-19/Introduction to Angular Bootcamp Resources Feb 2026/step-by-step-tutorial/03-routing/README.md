@@ -13,3 +13,11 @@ Visit http://localhost:4200/ and http://localhost:4200/home.
 
 ## What is achieved
 True client-side routing: navigating to `/home` renders `HomeComponent`; `/` redirects to home.
+
+## Concepts & Theory
+Angular Router maps paths to components via `Routes`. `redirectTo` + `pathMatch: 'full'` handles the default route. Standalone apps configure routes via `provideRouter`.
+
+## Hands-on
+- `hands-on/src/app/app.routes.ts`
+- `hands-on/src/app/app.config.ts` (provideRouter)
+

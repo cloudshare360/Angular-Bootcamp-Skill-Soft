@@ -14,3 +14,11 @@ Visit http://localhost:4200/login.
 
 ## What is achieved
 A login form mirroring register, ready for credential checking.
+
+## Concepts & Theory
+A login form mirrors register but posts nothing; it validates credentials. Standalone component with `ReactiveFormsModule`.
+
+## Hands-on
+- `hands-on/src/app/login/login.component.ts`
+- `hands-on/src/app/login/login.component.html`
+

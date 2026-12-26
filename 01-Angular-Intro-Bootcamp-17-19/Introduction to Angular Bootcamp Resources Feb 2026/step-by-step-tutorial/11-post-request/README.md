@@ -14,3 +14,10 @@ Visit http://localhost:4200/register, submit the form.
 
 ## What is achieved
 Register form now persists new employees to the JSON server.
+
+## Concepts & Theory
+`HttpClient.post()` sends data; `.subscribe({ next, error })` handles the response and errors.
+
+## Hands-on
+- `hands-on/src/app/register/register.component.ts` (`onSubmit`)
+

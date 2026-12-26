@@ -14,3 +14,11 @@ Visit http://localhost:4200/employees.
 
 ## What is achieved
 Employees fetched from the JSON server and rendered in the app.
+
+## Concepts & Theory
+`provideHttpClient()` enables HTTP. `HttpClient.get()` returns an `Observable`. Components inject `HttpClient` and call endpoints in `ngOnInit`.
+
+## Hands-on
+- `hands-on/src/app/app.config.ts`
+- `hands-on/src/app/employees/employees.component.ts`
+

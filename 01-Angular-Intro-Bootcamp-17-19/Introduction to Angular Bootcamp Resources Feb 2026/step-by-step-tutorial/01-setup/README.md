@@ -16,3 +16,12 @@ Open http://localhost:4200.
 
 ## What is achieved
 A running standalone Angular 19 app with a simplified `app.component.html` (only `<h1>` and `<router-outlet />`) and a signal-driven title.
+
+## Concepts & Theory
+Angular 19 ships standalone components by default. `signal()` creates reactive state; reading a signal in a template needs `()`.
+
+## Hands-on
+- `hands-on/src/main.ts` — bootstrapApplication
+- `hands-on/src/app/app.component.ts` — `title = 'skills19'` signal
+- `hands-on/src/index.html` — `<app-root>`
+

@@ -12,3 +12,11 @@ ng serve
 
 ## What is achieved
 Bootstrap styling applied to the app; forms and buttons render with Bootstrap classes.
+
+## Concepts & Theory
+Bootstrap CSS is added to `angular.json` `styles`. Utility classes (`form-group`, `btn btn-primary`) style forms and buttons.
+
+## Hands-on
+- `hands-on/angular.json` (styles array)
+- `hands-on/src/app/register/register.component.html`
+

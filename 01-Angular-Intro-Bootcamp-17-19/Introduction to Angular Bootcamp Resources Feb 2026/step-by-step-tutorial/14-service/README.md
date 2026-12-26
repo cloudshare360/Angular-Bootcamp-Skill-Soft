@@ -14,3 +14,11 @@ ng serve
 
 ## What is achieved
 Login logic extracted into a reusable `AuthService`; `LoginComponent` delegates to it.
+
+## Concepts & Theory
+Services are `@Injectable({ providedIn: 'root' })` singletons. `HttpClient` is injected; `Subject`/`Observable` expose async results.
+
+## Hands-on
+- `hands-on/src/app/auth/auth.service.ts`
+- `hands-on/src/app/login/login.component.ts`
+
