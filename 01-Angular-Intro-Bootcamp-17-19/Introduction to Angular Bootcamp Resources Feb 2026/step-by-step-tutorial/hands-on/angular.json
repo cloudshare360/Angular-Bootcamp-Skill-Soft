@@ -7,6 +7,13 @@
       "root": "",
       "sourceRoot": "src",
       "architect": {
+        "serve": {
+          "builder": "@angular-devkit/build-angular:dev-server",
+          "options": {
+            "port": 4200,
+            "buildTarget": "skills19:build:development"
+          }
+        },
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
@@ -22,11 +29,6 @@
             "production": { "optimization": true, "outputHashing": "all" },
             "development": { "optimization": false, "sourceMap": true }
           },
-          "defaultConfiguration": "production"
-        },
-        "serve": {
-          "builder": "@angular-devkit/build-angular:dev-server",
-          "options": { "port": 4200 },
           "defaultConfiguration": "development"
         }
       }
