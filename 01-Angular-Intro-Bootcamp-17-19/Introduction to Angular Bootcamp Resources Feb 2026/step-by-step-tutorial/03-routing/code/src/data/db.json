@@ -1,0 +1,24 @@
+{
+  "employees": [
+    {
+      "username": "Axle",
+      "password": "1234",
+      "id": "c74f"
+    },
+    {
+      "username": "Tom",
+      "password": "pass",
+      "id": "9b51"
+    },
+    {
+      "id": "bf9b",
+      "userName": "E2E",
+      "password": "pw"
+    },
+    {
+      "id": "2376",
+      "userName": "E2E",
+      "password": "pw"
+    }
+  ]
+}

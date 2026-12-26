@@ -1,0 +1,20 @@
+<div class="container">
+  <h2 class="pb-2">Login Form</h2>
+  <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+    <div class="form-group">
+      <label for="login-username">User name</label>
+      <input type="text" class="form-control" id="login-username" formControlName="userName">
+      @if (loginForm.controls['userName'].errors && !loginForm.controls['userName'].pristine) {
+        <small class="text-danger">Invalid</small>
+      }
+    </div>
+    <div class="form-group">
+      <label for="login-password">Password</label>
+      <input type="password" class="form-control" id="login-password" formControlName="password">
+      @if (loginForm.controls['password'].errors && !loginForm.controls['password'].pristine) {
+        <small class="text-danger">Invalid</small>
+      }
+    </div>
+    <button type="submit" class="btn btn-primary" [disabled]="!loginForm.valid">Login</button>
+  </form>
+</div>
