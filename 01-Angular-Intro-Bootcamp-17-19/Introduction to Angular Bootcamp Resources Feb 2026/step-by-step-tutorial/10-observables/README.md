@@ -18,6 +18,7 @@ Employee list rendered reactively from the HTTP observable.
 Observables represent async streams. The `async` pipe subscribes/unsubscribes automatically. `@for ... track $index` renders lists with native control flow.
 
 ## Hands-on
-- `hands-on/src/app/employees/employees.component.html`
-- `hands-on/src/app/employees/employees.component.ts`
+- `code/src/app/employees/employees.component.html`
+- `code/src/app/employees/employees.component.ts`
+- Run: `cd code && npm install --legacy-peer-deps && npm start`
 

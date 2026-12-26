@@ -19,6 +19,7 @@ A login form mirroring register, ready for credential checking.
 A login form mirrors register but posts nothing; it validates credentials. Standalone component with `ReactiveFormsModule`.
 
 ## Hands-on
-- `hands-on/src/app/login/login.component.ts`
-- `hands-on/src/app/login/login.component.html`
+- `code/src/app/login/login.component.ts`
+- `code/src/app/login/login.component.html`
+- Run: `cd code && npm install --legacy-peer-deps && npm start`
 

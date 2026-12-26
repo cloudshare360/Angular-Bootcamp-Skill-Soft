@@ -18,6 +18,7 @@ A local mock backend serving employee data, used by the Angular app for API call
 `json-server` turns a JSON file into a REST API. It watches `db.json` and exposes `/employees` CRUD endpoints.
 
 ## Hands-on
-- `hands-on/src/data/db.json`
-- `hands-on/package.json` ("server" script)
+- `code/src/data/db.json`
+- `code/package.json` ("server" script)
+- Run: `cd code && npm install --legacy-peer-deps && npm run server`
 

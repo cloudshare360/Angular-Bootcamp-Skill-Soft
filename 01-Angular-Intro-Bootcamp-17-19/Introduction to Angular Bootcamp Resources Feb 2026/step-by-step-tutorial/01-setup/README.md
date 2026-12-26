@@ -21,7 +21,8 @@ A running standalone Angular 19 app with a simplified `app.component.html` (only
 Angular 19 ships standalone components by default. `signal()` creates reactive state; reading a signal in a template needs `()`.
 
 ## Hands-on
-- `hands-on/src/main.ts` — bootstrapApplication
-- `hands-on/src/app/app.component.ts` — `title = 'skills19'` signal
-- `hands-on/src/index.html` — `<app-root>`
+- `code/src/main.ts` — bootstrapApplication
+- `code/src/app/app.component.ts` — `title = 'skills19'` signal
+- `code/src/index.html` — `<app-root>`
+- Run: `cd code && npm install --legacy-peer-deps && npm start`
 

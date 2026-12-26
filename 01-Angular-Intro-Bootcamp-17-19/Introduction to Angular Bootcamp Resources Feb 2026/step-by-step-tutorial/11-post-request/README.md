@@ -19,5 +19,6 @@ Register form now persists new employees to the JSON server.
 `HttpClient.post()` sends data; `.subscribe({ next, error })` handles the response and errors.
 
 ## Hands-on
-- `hands-on/src/app/register/register.component.ts` (`onSubmit`)
+- `code/src/app/register/register.component.ts` (`onSubmit`)
+- Run: `cd code && npm install --legacy-peer-deps && npm start`
 

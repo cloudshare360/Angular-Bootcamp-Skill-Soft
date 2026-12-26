@@ -5,8 +5,9 @@ Hands-on walkthrough derived from the NG19 PDFs in
 
 ## Structure
 
-- `<topic>/` — one folder per Part, with a short README and the relevant snippet.
-- `hands-on/` — a runnable Angular 19 standalone project (`src/`) containing all code for the topics.
+- `<topic>/` — one folder per Part, with a README (run, features, achieved, concepts/theory, hands-on) and a `code/` subfolder containing the runnable Angular app for that topic.
+- `hands-on/` — the canonical runnable Angular 19 standalone project (`src/`) containing all code for the topics (used for tests).
+- `TUTORIAL-Day01.md`, `TUTORIAL-Day02.md` — full step-by-step tutorials.
 
 ## Topic index
 
@@ -27,17 +28,31 @@ Hands-on walkthrough derived from the NG19 PDFs in
 | `13-persist-login` | localStorage + redirect | Day 02 P7 |
 | `14-service` | AuthService refactor | Day 02 P8 |
 
-## Run the hands-on app
+## Run a topic app
 
 ```bash
-cd hands-on
-npm install
+cd <topic>/code
+npm install --legacy-peer-deps
 npm run server     # terminal 1 — json-server on :4201
 npm start          # terminal 2 — Angular on :4200
 ```
 
 Open http://localhost:4200
 
-Note: JSON Server queries by field name; use `?username=<value>` for lookup
-(the tutorials use `userName` param which json-server maps to the `username` field
-only if the DB uses that key — see `src/data/db.json`).
+## Run the canonical hands-on app
+
+```bash
+cd hands-on
+npm install --legacy-peer-deps
+npm run server     # terminal 1 — json-server on :4201
+npm start          # terminal 2 — Angular on :4200
+```
+
+## Tests (in hands-on/)
+
+```bash
+npm test           # 23 unit tests, 100% coverage
+npx playwright test # 8 functional/integration tests
+```
+
+Note: JSON Server queries by field name; use `?username=<value>` for lookup.

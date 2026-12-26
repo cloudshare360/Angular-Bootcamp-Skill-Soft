@@ -19,6 +19,8 @@ Employees fetched from the JSON server and rendered in the app.
 `provideHttpClient()` enables HTTP. `HttpClient.get()` returns an `Observable`. Components inject `HttpClient` and call endpoints in `ngOnInit`.
 
 ## Hands-on
-- `hands-on/src/app/app.config.ts`
-- `hands-on/src/app/employees/employees.component.ts`
+- `code/src/app/app.config.ts`
+- `code/src/app/employees/employees.component.ts`
+- `code/src/app/employees/employees.component.html`
+- Run: `cd code && npm install --legacy-peer-deps && npm start`
 

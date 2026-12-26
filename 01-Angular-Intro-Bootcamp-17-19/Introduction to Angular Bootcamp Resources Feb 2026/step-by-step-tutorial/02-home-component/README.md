@@ -19,7 +19,8 @@ A home page that renders the original HTML layout, logo, and styles inside the n
 Components are TypeScript classes with `@Component` (selector, templateUrl, styleUrls). `ng g c` scaffolds them. Static assets go in `public/`.
 
 ## Hands-on
-- `hands-on/src/app/home/home.component.ts`
-- `hands-on/src/app/home/home.component.html`
-- `hands-on/public/chart.gif`
+- `code/src/app/home/home.component.ts`
+- `code/src/app/home/home.component.html`
+- `code/public/chart.gif`
+- Run: `cd code && npm install --legacy-peer-deps && npm start`
 

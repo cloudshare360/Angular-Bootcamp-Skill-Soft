@@ -18,6 +18,7 @@ True client-side routing: navigating to `/home` renders `HomeComponent`; `/` red
 Angular Router maps paths to components via `Routes`. `redirectTo` + `pathMatch: 'full'` handles the default route. Standalone apps configure routes via `provideRouter`.
 
 ## Hands-on
-- `hands-on/src/app/app.routes.ts`
-- `hands-on/src/app/app.config.ts` (provideRouter)
+- `code/src/app/app.routes.ts`
+- `code/src/app/app.config.ts` (provideRouter)
+- Run: `cd code && npm install --legacy-peer-deps && npm start`
 

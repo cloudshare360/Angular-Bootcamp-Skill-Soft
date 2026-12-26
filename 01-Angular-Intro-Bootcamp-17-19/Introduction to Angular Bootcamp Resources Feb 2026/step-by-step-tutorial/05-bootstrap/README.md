@@ -17,6 +17,7 @@ Bootstrap styling applied to the app; forms and buttons render with Bootstrap cl
 Bootstrap CSS is added to `angular.json` `styles`. Utility classes (`form-group`, `btn btn-primary`) style forms and buttons.
 
 ## Hands-on
-- `hands-on/angular.json` (styles array)
-- `hands-on/src/app/register/register.component.html`
+- `code/angular.json` (styles array)
+- `code/src/app/register/register.component.html`
+- Run: `cd code && npm install --legacy-peer-deps && npm start`
 

@@ -20,6 +20,7 @@ Successful login persists the user and redirects to home; invalid stays on login
 Query params filter JSON Server (`?username=...`). Compare returned user. Persist via `localStorage.setItem`. Redirect with `Router.navigateByUrl`.
 
 ## Hands-on
-- `hands-on/src/app/login/login.component.ts`
-- `hands-on/src/app/auth/auth.service.ts`
+- `code/src/app/login/login.component.ts`
+- `code/src/app/auth/auth.service.ts`
+- Run: `cd code && npm install --legacy-peer-deps && npm start`
 

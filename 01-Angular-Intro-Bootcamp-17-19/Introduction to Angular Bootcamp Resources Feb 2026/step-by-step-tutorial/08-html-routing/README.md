@@ -17,6 +17,8 @@ SPA navigation without full page reloads; styled nav bar across home/register/lo
 `routerLink` performs client-side navigation without full reloads. Components using `routerLink` must import `RouterModule`. Nav styling lives in `styles.css`.
 
 ## Hands-on
-- `hands-on/src/app/app.component.html` (nav + routerLink)
-- `hands-on/src/app/app.component.css`
+- `code/src/app/app.component.html` (nav + routerLink)
+- `code/src/app/app.component.css`
+- `code/src/app/home/home.component.html`
+- Run: `cd code && npm install --legacy-peer-deps && npm start`
 

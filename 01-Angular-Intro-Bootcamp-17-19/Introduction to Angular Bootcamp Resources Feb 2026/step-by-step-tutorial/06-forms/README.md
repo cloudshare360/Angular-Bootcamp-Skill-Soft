@@ -20,6 +20,7 @@ A working reactive register form wired to the component's form group.
 Reactive forms use `FormGroup`/`FormControl` with `ReactiveFormsModule`. Binding: `[formGroup]`, `(ngSubmit)`, `formControlName`. Value access via `this.registerForm.value`.
 
 ## Hands-on
-- `hands-on/src/app/register/register.component.ts`
-- `hands-on/src/app/register/register.component.html`
+- `code/src/app/register/register.component.ts`
+- `code/src/app/register/register.component.html`
+- Run: `cd code && npm install --legacy-peer-deps && npm start`
 
