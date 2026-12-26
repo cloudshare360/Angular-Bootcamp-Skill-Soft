@@ -2,10 +2,10 @@
 
 ## How to run
 ```bash
-npm install -g @angular/cli@19.0.0
-ng new skills19 --skip-tests --skip-git --style=css
-cd skills19
-ng serve -o
+cd code
+npm install --legacy-peer-deps
+npm run server     # terminal 1 — json-server on :4201
+npm start          # terminal 2 — Angular on :4200
 ```
 Open http://localhost:4200.
 
@@ -25,4 +25,3 @@ Angular 19 ships standalone components by default. `signal()` creates reactive s
 - `code/src/app/app.component.ts` — `title = 'skills19'` signal
 - `code/src/index.html` — `<app-root>`
 - Run: `cd code && npm install --legacy-peer-deps && npm start`
-

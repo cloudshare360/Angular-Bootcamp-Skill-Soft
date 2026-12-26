@@ -2,10 +2,13 @@
 
 ## How to run
 ```bash
-cd skills19
+cd code
+npm install --legacy-peer-deps
 ng g c home
-ng serve
+npm run server     # terminal 1 — json-server on :4201
+npm start          # terminal 2 — Angular on :4200
 ```
+Open http://localhost:4200.
 
 ## Features covered
 - Generating a standalone component with `ng g c`
@@ -23,4 +26,3 @@ Components are TypeScript classes with `@Component` (selector, templateUrl, styl
 - `code/src/app/home/home.component.html`
 - `code/public/chart.gif`
 - Run: `cd code && npm install --legacy-peer-deps && npm start`
-
