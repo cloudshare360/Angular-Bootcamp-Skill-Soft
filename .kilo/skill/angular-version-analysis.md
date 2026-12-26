@@ -34,6 +34,14 @@ User asks about Angular versions, compatibility, which bootcamp uses which versi
   - `code-d2`: `skills21-d1-p2/p4/p5` → 21.2.0
   - `code-d3`: `skills21-d2-p02/p03` → 21.2.0
 
+## Snippet folders (no package.json — not runnable projects)
+Some folders contain only component/snippet files (no `package.json`/`angular.json`). Treat as code fragments, not versioned projects:
+- `01-.../Introduction to Angular Bootcamp Resources Feb 2026/Day01/`
+  - `app-d1-p3`, `app-d1-p6`, `src-d1-p2`, `HTML` → snippet folders (no package.json)
+  - `skills-d1-p1`, `skills-d1-p8` → full Angular 17 CLI projects
+- `01-.../Introduction to Angular Bootcamp Resources Feb 2026/Day02/`
+  - `app-d2-p1..p7` → snippet folders (no package.json); day context is Angular 17 (Day02 NG19 Intro.pdf)
+
 ## Token optimization
 - Use `grep -rho`/loop over zips; never read each file fully
 - Return cached results when files unchanged; re-run only on invalidation

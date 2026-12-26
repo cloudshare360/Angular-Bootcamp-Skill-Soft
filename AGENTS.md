@@ -10,6 +10,12 @@ Repository of Angular bootcamp resources organized by learning order. Not a prod
 | 02 | `02-Angular18-Copilot-Bootcamp` | 18 | GitHub Copilot + Angular |
 | 03 | `03-Angular-AI-Bootcamp-17-21` | 17 / 21 | Angular + AI (code-d1=17, code-d2/d3=21) |
 
+### 01 Feb 2026 sub-structure
+`Introduction to Angular Bootcamp Resources Feb 2026/`
+- `Day01/`: `skills-d1-p1`, `skills-d1-p8` = Angular 17 CLI projects; `app-d1-p3`, `app-d1-p6`, `src-d1-p2`, `HTML` = snippet folders (no package.json)
+- `Day02/`: `app-d2-p1..p7` = snippet folders (no package.json); day context Angular 17 (`Day02 NG19 Intro.pdf`)
+- `skills19_starter/` = Angular 19 CLI project
+
 ## Tech stack
 - Angular CLI projects (standalone components, signals, native control flow `@if/@for/@switch`)
 - TypeScript strict mode
