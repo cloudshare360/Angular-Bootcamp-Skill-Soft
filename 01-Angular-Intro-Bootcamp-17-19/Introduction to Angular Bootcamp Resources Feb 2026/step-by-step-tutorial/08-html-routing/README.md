@@ -1,5 +1,14 @@
-# 08 — HTML & Complete Routing (Day 02 Part 2)
+# 08 — HTML & Complete Routing
 
-- Replace physical links with `routerLink="/home"` etc. in `home.component.html` and `register.component.html`.
-- Import `RouterModule` in components that use `routerLink`.
-- Update `styles.css` for header/nav/logo (see `hands-on/src/app/app.component.css`).
+## How to run
+```bash
+ng serve
+```
+
+## Features covered
+- `routerLink` instead of physical `<a href>`
+- `RouterModule` imported in components
+- Nav styling in `styles.css`
+
+## What is achieved
+SPA navigation without full page reloads; styled nav bar across home/register/login.

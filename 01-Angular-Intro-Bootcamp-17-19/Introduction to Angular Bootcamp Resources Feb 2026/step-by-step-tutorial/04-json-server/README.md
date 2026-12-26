@@ -1,17 +1,15 @@
-# 04 — JSON Server (Day 01 Part 4)
+# 04 — JSON Server
 
+## How to run
 ```bash
 npm install json-server --save-dev
+npm run server   # http://localhost:4201/employees
 ```
 
-Create `src/data/db.json`:
-```json
-{ "employees": [ { "username": "Axle", "password": "1234" } ] }
-```
+## Features covered
+- Mock REST API with `db.json`
+- `package.json` script `server`
+- CRUD endpoint `/employees`
 
-Add script in `package.json`:
-```json
-"server": "json-server --watch ./src/data/db.json"
-```
-
-Run `npm run server` → API at http://localhost:4201/employees.
+## What is achieved
+A local mock backend serving employee data, used by the Angular app for API calls.

@@ -1,9 +1,16 @@
-# 14 — AuthService (Day 02 Part 8, optional)
+# 14 — AuthService
 
+## How to run
 ```bash
 ng generate service auth
+npm run server
+ng serve
 ```
 
-Create `AuthService` (`@Injectable({providedIn:'root'})`) with `login()` returning
-`Observable<boolean>` via `Subject`. Inject it into `LoginComponent` and call
-`auth.login(...)`; navigate on result. See `hands-on/src/app/auth/auth.service.ts`.
+## Features covered
+- `@Injectable({ providedIn: 'root' })` singleton service
+- `HttpClient` injected into service
+- `Subject` + `Observable<boolean>` for async login result
+
+## What is achieved
+Login logic extracted into a reusable `AuthService`; `LoginComponent` delegates to it.

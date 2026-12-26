@@ -1,13 +1,16 @@
-# 09 — API Calls (Day 02 Part 3)
+# 09 — API Calls
 
+## How to run
 ```bash
-ng g c employees
+npm run server   # json-server on :4201
+ng serve         # Angular on :4200
 ```
+Visit http://localhost:4200/employees.
 
-- Add route `employees` → `EmployeesComponent`.
-- In `app.config.ts` add `provideHttpClient()` to providers.
-- In `employees.component.ts` inject `HttpClient` and set:
-  ```ts
-  employees$ = this.http.get<Employee[]>('http://localhost:4201/employees');
-  ```
-  in `ngOnInit()`.
+## Features covered
+- `provideHttpClient()` in `app.config.ts`
+- `HttpClient` injection + `HttpClient.get()`
+- `EmployeesComponent` route + nav link
+
+## What is achieved
+Employees fetched from the JSON server and rendered in the app.

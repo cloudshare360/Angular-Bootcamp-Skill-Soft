@@ -1,8 +1,16 @@
-# 12 — Login (Day 02 Part 6)
+# 12 — Login
 
+## How to run
 ```bash
 ng g c login --skip-tests -s
+ng serve
 ```
+Visit http://localhost:4200/login.
 
-- Copy register form logic, rename to `loginForm`, clear `onSubmit()`, update copy.
-- Add `/login` route + nav link.
+## Features covered
+- New `LoginComponent` with `ReactiveFormsModule`
+- `/login` route and nav link
+- Login form (userName, password)
+
+## What is achieved
+A login form mirroring register, ready for credential checking.

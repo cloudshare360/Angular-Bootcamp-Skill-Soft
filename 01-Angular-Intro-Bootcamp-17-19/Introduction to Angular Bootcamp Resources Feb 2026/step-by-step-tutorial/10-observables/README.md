@@ -1,9 +1,15 @@
-# 10 — Observables & Async (Day 02 Part 4)
+# 10 — Observables & Async
 
-- Import `CommonModule` in `EmployeesComponent` imports.
-- Template:
-  ```html
-  @for (employee of employees$ | async; track $index) {
-    <div>Employee {{ employee.username }} using {{ employee.password }}</div>
-  }
-  ```
+## How to run
+```bash
+ng serve
+```
+Visit http://localhost:4200/employees.
+
+## Features covered
+- `Observable<any>` property
+- `async` pipe in template
+- `@for ... track $index` native control flow
+
+## What is achieved
+Employee list rendered reactively from the HTTP observable.

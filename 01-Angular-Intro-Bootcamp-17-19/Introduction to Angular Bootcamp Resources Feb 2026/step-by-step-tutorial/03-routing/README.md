@@ -1,13 +1,15 @@
-# 03 — Routing (Day 01 Part 3)
+# 03 — Routing
 
-Edit `src/app/app.routes.ts`:
-
-```ts
-export const routes: Routes = [
-  { path: '', redirectTo: '/home', pathMatch: 'full' },
-  { path: 'home', component: HomeComponent }
-];
+## How to run
+```bash
+ng serve
 ```
+Visit http://localhost:4200/ and http://localhost:4200/home.
 
-Remove `<app-home>` from `app.component.html`; keep only `<router-outlet />`.
-Visit `/home`.
+## Features covered
+- `app.routes.ts` with `Routes` array
+- Default redirect path `'' -> '/home'`
+- Standalone routing (no AppModule)
+
+## What is achieved
+True client-side routing: navigating to `/home` renders `HomeComponent`; `/` redirects to home.

@@ -1,10 +1,16 @@
-# 02 — Home Component (Day 01 Part 2)
+# 02 — Home Component
 
+## How to run
 ```bash
+cd skills19
 ng g c home
+ng serve
 ```
 
-- Import `HomeComponent` in `app.component.ts` and add to `imports`.
-- Put `<app-home></app-home>` in `app.component.html` (keep `<router-outlet />` last).
-- Copy HTML from `HTML/index.html` (no `<body>`/`<script>`) into `home.component.html`.
-- Copy `chart.gif` to `public/`, CSS from `HTML/styles.css` to `src/styles.css`.
+## Features covered
+- Generating a standalone component with `ng g c`
+- Importing `HomeComponent` into `AppComponent`
+- Copying legacy HTML/CSS and static assets (`chart.gif`) into `public/`
+
+## What is achieved
+A home page that renders the original HTML layout, logo, and styles inside the new Angular 19 app.
